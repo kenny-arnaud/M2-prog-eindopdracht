@@ -6,6 +6,14 @@ namespace M2_prog_eindopdracht
 {
     internal class Item
     {
-        blalalal
+        public string name;
+        public int amount;
+
+        public Item(string _name, int _amount)
+        {
+            amount = _amount;
+            name = _name;
+        }
+
     }
 }

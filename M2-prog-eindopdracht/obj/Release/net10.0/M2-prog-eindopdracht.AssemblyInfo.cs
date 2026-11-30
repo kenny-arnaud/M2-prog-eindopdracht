@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("M2-prog-eindopdracht")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5c1c31325860b08073a3d28f60dee31c07923c03")]
 [assembly: System.Reflection.AssemblyProductAttribute("M2-prog-eindopdracht")]
 [assembly: System.Reflection.AssemblyTitleAttribute("M2-prog-eindopdracht")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
